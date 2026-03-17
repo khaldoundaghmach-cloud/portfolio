@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Khaldoun</title>
+    <meta name="description"
+          content="Portfolio développeur présentant 6 projets, compétences et contact." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container nav-container">
+            <div class="logo">KD</div>
+
+            <nav class="nav" id="nav">
+                <a href="#accueil">Accueil</a>
+                <a href="#apropos">À propos</a>
+                <a href="#projets">Projets</a>
+                <a href="#competences">Compétences</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">
+                ☰
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="accueil">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <p class="hero-tag">Portfolio développeur</p>
+                <h1>
+                    Salut, moi c’est <span>Khaldoun</span><br />
+                    Étudiant en informatique
+                </h1>
+                <p class="hero-description">
+                    Je conçois des applications web, des outils de gestion et des projets
+                    logiciels avec une approche orientée interface, logique métier et base
+                    de données.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+                    <a href="#contact" class="btn btn-secondary">Me contacter</a>
+                </div>
+            </div>
+
+          <div class="hero-photo-card">
+                        <img
+                            src="images/photo-profil.webp"
+                            alt="Photo de profil"
+                            class="hero-photo"
+                />
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- A PROPOS -->
+    <section class="section" id="apropos">
+        <div class="container">
+            <div class="section-title">
+                <p class="section-subtitle">Présentation</p>
+                <h2>À propos de moi</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>Mon profil</h3>
+                    <p>
+                        Je suis étudiant en BUT Informatique et je m’intéresse au
+                        développement web, aux applications de gestion, aux bases de données
+                        et à la conception d’interfaces propres et efficaces.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <h3>Ma manière de travailler</h3>
+                    <p>
+                        J’aime structurer les projets proprement, séparer le front du back,
+                        concevoir les données avec logique et produire un rendu clair,
+                        moderne et utile.
+                    </p>
+                </div>
+
+                <div class="about-card">
+                    <h3>Mon objectif</h3>
+                    <p>
+                        Construire des projets solides pour enrichir mon expérience,
+                        développer mes compétences techniques et préparer la suite de mon
+                        parcours en entreprise.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section class="section projects-section" id="projets">
+        <div class="container">
+            <div class="section-title">
+                <p class="section-subtitle">Réalisations</p>
+                <h2>Mes 6 projets</h2>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Tous</button>
+                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="java">Java</button>
+                <button class="filter-btn" data-filter="data">Data</button>
+            </div>
+
+            <div class="projects-slider-wrapper">
+                <button class="slider-arrow left" id="projects-left" aria-label="Aller à gauche">
+                    &#10094;
+                </button>
+
+             
+                    <div class="projects-slider" id="projects-slider">
+  <!-- Projet 1 -->
+  <article class="project-card" data-category="java data">
+    <img src="images/projet1.jpg" alt="Aperçu projet CarboneIUT" class="project-image" />
+
+    <div class="project-content">
+      <div class="project-top">
+        <span class="project-badge">Java</span>
+        <h3>CarboneIUT</h3>
+        <p>
+          Application de calcul d’empreinte carbone liée au transport et à
+          l’alimentation avec logique métier, contrôleurs et tests.
+        </p>
+      </div>
+
+      <div class="project-tech">
+        <span>Java</span>
+        <span>Swing</span>
+        <span>JUnit</span>
+      </div>
+
+      <div class="project-actions">
+        <a href="https://github.com/khaldoundaghmach-cloud/Pixel_Quest" target="_blank" class="project-link secondary">
+          Voir le code
+        </a>
+        <button class="project-btn" data-project="1">Voir plus</button>
+      </div>
+    </div>
+  </article>
+
+  <!-- Projet 2 -->
+  <article class="project-card" data-category="java web">
+    <img src="images/projet2.jpg" alt="Aperçu projet SAE S3" class="project-image" />
+
+    <div class="project-content">
+      <div class="project-top">
+        <span class="project-badge">Gestion</span>
+        <h3>SAE S3 - Gestion de groupes</h3>
+        <p>
+          Plateforme de gestion d’étudiants, groupes, covoiturages et notes
+          avec interface, base de données et logique métier.
+        </p>
+      </div>
+
+      <div class="project-tech">
+        <span>JavaFX</span>
+        <span>MySQL</span>
+        <span>REST</span>
+      </div>
+
+      <div class="project-actions">
+        <a href="https://github.com/khaldoundaghmach-cloud/Pixel_Quest" target="_blank" class="project-link secondary">
+          Voir le code
+        </a>
+        <button class="project-btn" data-project="2">Voir plus</button>
+      </div>
+    </div>
+  </article>
+
+  <!-- Projet 3 -->
+  <article class="project-card" data-category="web">
+    <img src="images/projet3.jpg" alt="Aperçu projet Portfolio personnel" class="project-image" />
+
+    <div class="project-content">
+      <div class="project-top">
+        <span class="project-badge">Web</span>
+        <h3>Portfolio personnel</h3>
+        <p>
+          Site vitrine moderne pour présenter mon profil, mes projets, mes
+          compétences et permettre un contact simple.
+        </p>
+      </div>
+
+      <div class="project-tech">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+      </div>
+
+      <div class="project-actions">
+        <a href="https://github.com/ton-user/portfolio" target="_blank" class="project-link secondary">
+          Voir le code
+        </a>
+        <button class="project-btn" data-project="3">Voir plus</button>
+      </div>
+    </div>
+  </article>
+
+  <!-- Projet 4 -->
+  <article class="project-card" data-category="web">
+    <img src="images/projet4.jpg" alt="Aperçu projet Algo Visualizer" class="project-image" />
+
+    <div class="project-content">
+      <div class="project-top">
+        <span class="project-badge">Visualisation</span>
+        <h3>Algo Visualizer</h3>
+        <p>
+          Interface de visualisation d’algorithmes comme les tris ou les
+          parcours, pensée pour mieux comprendre les mécanismes.
+        </p>
+      </div>
+
+      <div class="project-tech">
+        <span>JavaScript</span>
+        <span>Canvas</span>
+        <span>UI</span>
+      </div>
+
+      <div class="project-actions">
+        <a href="https://github.com/ton-user/algo-visualizer" target="_blank" class="project-link secondary">
+          Voir le code
+        </a>
+        <button class="project-btn" data-project="4">Voir plus</button>
+      </div>
+    </div>
+  </article>
+
+  <!-- Projet 5 -->
+  <article class="project-card" data-category="data web">
+    <img src="images/projet5.jpg" alt="Aperçu projet Dashboard Data" class="project-image" />
+
+    <div class="project-content">
+      <div class="project-top">
+        <span class="project-badge">Dashboard</span>
+        <h3>Dashboard Data</h3>
+        <p>
+          Tableau de bord interactif avec statistiques, graphiques, filtres
+          et affichage lisible de données.
+        </p>
+      </div>
+
+      <div class="project-tech">
+        <span>JavaScript</span>
+        <span>Charts</span>
+        <span>Data UI</span>
+      </div>
+
+      <div class="project-actions">
+        <a href="https://github.com/ton-user/dashboard-data" target="_blank" class="project-link secondary">
+          Voir le code
+        </a>
+        <button class="project-btn" data-project="5">Voir plus</button>
+      </div>
+    </div>
+  </article>
+
+  <!-- Projet 6 -->
+  <article class="project-card" data-category="web java">
+    <img src="images/projet6.jpg" alt="Aperçu projet API de gestion" class="project-image" />
+
+    <div class="project-content">
+      <div class="project-top">
+        <span class="project-badge">Backend</span>
+        <h3>API de gestion</h3>
+        <p>
+          Développement d’une API pour manipuler des données, gérer les
+          utilisateurs et structurer les échanges entre services.
+        </p>
+      </div>
+
+      <div class="project-tech">
+        <span>API</span>
+        <span>SQL</span>
+        <span>Architecture</span>
+      </div>
+
+      <div class="project-actions">
+        <a href="https://github.com/ton-user/api-gestion" target="_blank" class="project-link secondary">
+          Voir le code
+        </a>
+        <button class="project-btn" data-project="6">Voir plus</button>
+      </div>
+    </div>
+  </article>
+</div>
+
+                
+
+                <button class="slider-arrow right" id="projects-right" aria-label="Aller à droite">
+                    &#10095;
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPETENCES -->
+    <section class="section" id="competences">
+        <div class="container">
+            <div class="section-title">
+                <p class="section-subtitle">Compétences</p>
+                <h2>Technologies que j’utilise</h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">HTML / CSS</div>
+                <div class="skill-card">JavaScript</div>
+                <div class="skill-card">Java</div>
+                <div class="skill-card">JavaFX / Swing</div>
+                <div class="skill-card">SQL / MySQL</div>
+                <div class="skill-card">Git / GitHub</div>
+                <div class="skill-card">UML / MVC</div>
+                <div class="skill-card">APIs REST</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <p class="section-subtitle">Contact</p>
+                <h2>Travaillons ensemble</h2>
+            </div>
+
+            <div class="contact-box">
+                <p>
+                    Tu peux me contacter pour un stage, une alternance ou un projet.
+                </p>
+                <div class="contact-links">
+                    <a href="khaldoundaghmach@icloud.com" class="btn btn-primary">Email</a>
+                    <a href="https://www.linkedin.com/in/khaldoun-daghmach-453b91387/" class="btn btn-secondary">LinkedIn</a>
+                    <a href="#" class="btn btn-secondary">GitHub</a>
+                    <a href="assets/Khaldoun_cv.pdf" download class="btn btn-secondary">
+                        Télécharger mon CV
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© 2026 Khaldoun - Portfolio personnel</p>
+            <button id="back-to-top" class="back-to-top">↑</button>
+        </div>
+    </footer>
+
+    <!-- MODALE -->
+    <div class="modal" id="project-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-modal">&times;</button>
+            <h3 id="modal-title">Titre du projet</h3>
+            <p id="modal-description">Description détaillée du projet</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
