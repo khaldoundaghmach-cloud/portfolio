@@ -102,15 +102,30 @@ const modalDescription = document.getElementById("modal-description");
 
 const projectDetails = {
   1: {
-    title: "CarboneIUT",
+    title: "Le Rat De Wall Street",
     description:
-      "CarboneIUT est une application développée pour estimer l’empreinte carbone hebdomadaire d’un utilisateur selon ses habitudes de transport et d’alimentation. Le projet met en avant la structuration du code Java, la séparation des responsabilités, la logique de calcul et l’utilisation de tests pour vérifier les comportements attendus."
+    "Le rat de WallStreet est un jeu multijoueur compétitif jouable sur navigateur, dans lequel chaque joueur incarne un trader devant acheter et vendre des actions en temps réel pour maximiser sa richesse. Le front-end est développé en Vue.js, permettant de gérer dynamiquement l’interface utilisateur, les mises à jour en temps réel des données (prix des actions, classement, statistiques) et d’assurer une expérience fluide et réactive. Le jeu repose sur une communication temps réel avec le serveur via Socket.io, où chaque action des joueurs impacte directement l’évolution du marché. Cette interaction crée un effet de groupe et rend chaque partie unique. Une particularité du projet est l’utilisation d’un écran central partagé affichant les informations globales (leaderboard, courbes, événements), renforçant l’aspect compétitif et social du jeu. L’architecture repose sur une stack web complète avec Vue.js (front-end), Node.js et Socket.io (back-end), permettant une communication bidirectionnelle efficace entre tous les joueurs. Ce projet m’a permis de travailler sur le développement front-end réactif, la gestion d’états en temps réel, ainsi que la conception d’une expérience utilisateur dynamique et collective. "
   },
   2: {
     title: "SAE S3 - Gestion de groupes",
-    description:
-      "Ce projet consiste à gérer des étudiants, leurs groupes, leurs notes, leurs covoiturages et plusieurs contraintes métier. L’application combine interface, base de données et logique métier. Le but est d’avoir une solution cohérente, robuste et exploitable dans un cadre académique."
-  },
+description: `
+Dans le cadre du projet SAE S3, nous avons conçu et développé une plateforme de gestion de groupes destinée aux services d’enseignement.
+
+Le système repose sur plusieurs composants partageant une même base de données MariaDB :
+- une application Java permettant aux utilisateurs d’interagir avec le système via une interface dédiée
+- un site web développé en HTML/CSS/PHP accédant directement à la base de données
+- une API REST en PHP utilisée par l’application Java pour structurer les échanges
+
+L’application permet aux étudiants et aux enseignants de créer, modifier et gérer des groupes, tout en exécutant des algorithmes de répartition.
+
+Le projet a impliqué une phase complète de conception :
+- modélisation UML (cas d’utilisation, navigation, classes)
+- conception de la base de données (MCD, dépendances fonctionnelles, dictionnaire de données)
+- définition des échanges réseau via HTTP et JSON
+
+Ce projet m’a permis de travailler sur une architecture multi-composants, la cohérence entre plusieurs points d’accès à une même base de données, ainsi que sur la conception et le développement d’interfaces adaptées aux différents utilisateurs.
+`
+},
   3: {
     title: "Portfolio personnel",
     description:
